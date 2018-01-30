@@ -1,1 +1,1 @@
-Welcome to the tech-catalog-docs wiki!
+Welcome to the tech-catalog-docs wiki.
